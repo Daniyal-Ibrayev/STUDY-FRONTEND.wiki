@@ -11,5 +11,6 @@
 
 > ### Git
 * [Learn Git Brainching](https://learngitbranching.js.org)
+* [Что такое Git для Начинающих](https://www.youtube.com/watch?v=VJm_AjiTEEc&ab_channel=VladMishustin)
 
 
