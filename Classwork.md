@@ -6,9 +6,10 @@
 ## Lessons links
 
 > ### Study HTML and CSS
-1. [HTML Overview](https://web.dev/learn/html/overview?hl=ru)
+* [HTML Overview](https://web.dev/learn/html/overview?hl=ru)
+* [HTML Tutorial](https://www.w3schools.com/html/)
 
 > ### Git
-1. [Learn Git Brainching](https://learngitbranching.js.org)
+* [Learn Git Brainching](https://learngitbranching.js.org)
 
 
