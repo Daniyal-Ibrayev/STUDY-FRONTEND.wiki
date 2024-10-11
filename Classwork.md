@@ -8,6 +8,9 @@
 > ### Study HTML and CSS
 * [HTML Overview](https://web.dev/learn/html/overview?hl=ru)
 * [HTML Tutorial](https://www.w3schools.com/html/)
+* [Верстка для самых маленьких. Верстаем страницу по БЭМу](https://habr.com/ru/articles/203440/)
+* [Каскад и наследование](https://developer.mozilla.org/ru/docs/Learn/CSS/Building_blocks/Cascade_and_inheritance)
+* [HTML: Вложенность тегов](https://code-basics.com/ru/languages/html/lessons/nested-tag)
 
 > ### Git
 * [Learn Git Brainching](https://learngitbranching.js.org)
