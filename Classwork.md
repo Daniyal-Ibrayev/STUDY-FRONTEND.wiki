@@ -5,4 +5,10 @@
 
 ## Lessons links
 
+> ### Study HTML and CSS
+1. [HTML Overview](https://web.dev/learn/html/overview?hl=ru)
+
+> ### Git
+1. [Learn Git Brainching](https://learngitbranching.js.org)
+
 
