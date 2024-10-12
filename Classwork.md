@@ -5,7 +5,7 @@
 
 ## Lessons links
 
-> ### Study HTML and CSS
+> ### HTML and CSS
 * [HTML Overview](https://web.dev/learn/html/overview?hl=ru)
 * [HTML Tutorial](https://www.w3schools.com/html/)
 * [Верстка для самых маленьких. Верстаем страницу по БЭМу](https://habr.com/ru/articles/203440/)
@@ -17,4 +17,5 @@
 * [Что такое Git для Начинающих](https://www.youtube.com/watch?v=VJm_AjiTEEc&ab_channel=VladMishustin)
 * [Git: Конфликты для Начинающих](https://www.youtube.com/watch?v=F7FnnfnB9YY&ab_channel=VladMishustin)
 
-
+> ### JavaScript
+* [Современный учебник JavaScript](https://learn.javascript.ru/)
